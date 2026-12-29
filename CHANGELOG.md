@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.0 - 2026-12-29 (first public release)
+- Same disc, byte for byte, as the playtested 0.1.2 build, under the public version number.
+- Released as an xdelta patch for track 1, with a `.cue` file.
+
 ## Repository - 2026-12-29
 - Added README and noncommercial licenses. `tools/mame/run.sh` takes the MAME folder from `MAME_DIR`; the drawing tools create their output folder.
 

@@ -1,6 +1,6 @@
 # Playtest report: Crows - The Battle Action (Saturn, English), 2026-12-29
 
-- **Final build:** 0.1.2, track 1 SHA-1 `0c1707757cd55684802a38034ac0f8c779cc0bc3`. Menus were first explored on 0.1.0 (`f00b64dc`); 0.1.1 (`17b5026c`) was an intermediate fix.
+- **Final build:** 0.1.2 (released unchanged as 0.8.0), track 1 SHA-1 `0c1707757cd55684802a38034ac0f8c779cc0bc3`. Menus were first explored on 0.1.0 (`f00b64dc`); 0.1.1 (`17b5026c`) was an intermediate fix.
 - **Emulator:** MAME 0.289 `saturnjp`, no window, no sound. BIOS matches overseas v1.01a. CD-block ROM is a blank placeholder. MAME rates this driver "preliminary" and has no savestates for it.
 - **Play:** a bot (`tools/mame/bot.lua`) reads positions and health and only presses buttons. EASY level, continues used. The only memory edits were the Bitoh and Kunou checks marked "Debug poke".
 - **Launch:** `ID=ha2 BOT=6500 PLAN=... bash tools/mame/run.sh auto.lua 2400 auto_ha2.log` (see `docs/debug_tools.md`).

@@ -1,4 +1,4 @@
-# Text coverage (v0.1.2)
+# Text coverage (v0.8.0)
 
 The game has no encoded script and no text renderer. Everything the player reads is pre-drawn.
 
@@ -39,7 +39,7 @@ File sizes, disc layout, program code, VRAM layout and sprite sizes are unchange
 ## Playtest coverage (separate from text coverage)
 Full details and gallery: `work/playtests/crows-20261229/report.md`. Earlier images: `work/ui/playtest_v0.1.0/`.
 
-- Stages 1-3 cleared by normal play on 0.1.2, and the stage 4 title reached. All three translated stage titles were seen this way.
+- Stages 1-3 cleared by normal play on 0.1.2, the same disc as 0.8.0, and the stage 4 title reached. All three translated stage titles were seen this way.
 - Seen in game: 78 of 80 records. `BUILD` 7 PUNCH and 8 KICK are in no move list seen and may be unused.
 - Bitoh is still locked after stage 3, so that fighter's screens were checked with a debug poke.
 - Open: B03, a boss lock-up in stage 1 that also happens on the original disc.

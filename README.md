@@ -14,10 +14,8 @@ The parts that most need a player are listed under [Status](#status). A run on a
 
 ## Play it
 
-**No patch has been published yet.** Version 0.1.2 is built and in testing. When it is released, the download will be on the
-[Releases](https://github.com/retro-trans/Crows-The-Battle-Action/releases) page. Until then you can [build it](#translate-it) from your own disc.
-
-Version 0.1.2 covers all 80 text pictures found in the game:
+The latest release is **[v0.8.0](https://github.com/retro-trans/Crows-The-Battle-Action/releases/tag/v0.8.0)**, the first public one. It covers all
+80 text pictures found in the game:
 
 - The opening narration.
 - The Japanese stage titles. The others were already in English.
@@ -28,24 +26,30 @@ Options, health bars and credits were already in English. The title logo, shop s
 
 ### Apply
 
+You need your own disc image, split into one `.bin` per track. Only track 1 is patched.
+
 | Platform | Edition | Required input | Patch |
 | --- | --- | --- | --- |
-| Sega Saturn | Original (T-16806G V1.001) | Track 1 of the Japanese disc as a raw `.bin` (2352 bytes per sector) | `Crows - The Battle Action (English v0.1.2).xdelta` (not published yet) |
+| Sega Saturn | Japan (T-16806G V1.001) | Track 1 `.bin`, 306,670,224 bytes | `Crows-The-Battle-Action-English-v0.8.0.xdelta` |
 
-Only track 1 changes. It must match these values:
+**With Retro Trans**
 
-| | |
+1. Open [Retro Trans](https://github.com/retro-trans/retro-trans-tools) and refresh the catalog.
+2. Under **Automatic**, select your original **track 1 `.bin`**, not the `.cue`, and choose **Latest**.
+3. Save the result as `Crows - The Battle Action (English v0.8.0) (Track 1).bin`, in the same folder as your original track 2.
+4. Unzip `Crows-The-Battle-Action-CUE-v0.8.0.zip` into that folder and open its `.cue`. It expects track 2 to be called
+   `Crows - The Battle Action for SegaSaturn (Japan) (Track 2).bin`.
+
+**By hand:** use DeltaPatcher or xdelta3, then follow steps 3 and 4:
+
+    xdelta3 -d -s "Crows - The Battle Action for SegaSaturn (Japan) (Track 1).bin" Crows-The-Battle-Action-English-v0.8.0.xdelta "Crows - The Battle Action (English v0.8.0) (Track 1).bin"
+
+| | Track 1 SHA-256 |
 | --- | --- |
-| Size | 306,670,224 bytes |
-| SHA-1 | `3e45749ffddf4c275e9f392947d5d37731403dd1` |
-| MD5 | `2d8be5f1778c89e357c7c61aead7a503` |
+| Original | `d2121f5ca2191baa86c6750836c1137f4c7e330db112d3164e1d138228a0259f` |
+| Patched | `66e7545febbe436ecb22ac2136d5ac9ae24c9ffa5555a13d7dc0596fee9332c9` |
 
-Use Delta Patcher, or xdelta3 on the command line:
-
-    xdelta3 -d -s "Crows (Japan) (Track 1).bin" "Crows - The Battle Action (English v0.1.2).xdelta" "Crows (English v0.1.2) (Track 1).bin"
-
-The result must have the SHA-1 `0c1707757cd55684802a38034ac0f8c779cc0bc3`. Copy the original `.cue`, change the track 1 file name inside it,
-and keep track 2 as it is.
+A CHD has to be extracted to separate tracks first. A disc image with both tracks in one `.bin` will not work.
 
 **Start the patched game from a cold boot.** Emulator save states from the Japanese disc keep the old graphics in memory. Saves made with the
 Japanese version have not been tested.
@@ -75,11 +79,11 @@ Put these files from your own disc in this folder, with exactly these names:
 python tools/disc.py extract         # extract the disc
 #   edit the "text" fields in work/translation/en/ui.en.json
 python tools/build.py preview        # draw every record to work/source/render/en.png
-python tools/build.py build 0.1.2    # build the disc in work/output
-python tools/verify.py 0.1.2         # read the disc back and check it
+python tools/build.py build 0.8.0    # build the disc in work/output
+python tools/verify.py 0.8.0         # read the disc back and check it
 ```
 
-Without any changes this rebuilds the exact 0.1.2 disc above. [docs/debug_tools.md](docs/debug_tools.md) explains record IDs and formats.
+Without any changes this rebuilds the exact 0.8.0 disc above. [docs/debug_tools.md](docs/debug_tools.md) explains record IDs and formats.
 
 ## What is here
 
