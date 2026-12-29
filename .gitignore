@@ -1,0 +1,15 @@
+*.bin
+*.cue
+*.iso
+work/source/
+work/output/
+work/emulator/
+work/venv/
+work/translation/**/*.json
+!work/translation/**/*.en.json
+__pycache__/
+*.xdelta
+pip-*/
+work/playtests/*/add.sh
+work/ui/en_all_records_v0.1.0.png
+work/ui/opening_narration_mockup_v0.1.0.png

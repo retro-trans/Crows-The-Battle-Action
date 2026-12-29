@@ -1,0 +1,645 @@
+[
+ {
+  "id": "SPRDAT/0",
+  "text": [
+   "Uniform on my back,"
+  ],
+  "style": "narration",
+  "x": null,
+  "align": "left"
+ },
+ {
+  "id": "SPRDAT/1",
+  "text": [
+   "temples shaved in deep."
+  ],
+  "style": "narration",
+  "x": null,
+  "align": "left"
+ },
+ {
+  "id": "SPRDAT/2",
+  "text": [
+   "I'd rather have a fight"
+  ],
+  "style": "narration",
+  "x": null,
+  "align": "left"
+ },
+ {
+  "id": "SPRDAT/3",
+  "text": [
+   "than three meals a day!"
+  ],
+  "style": "narration",
+  "x": null,
+  "align": "left"
+ },
+ {
+  "id": "SPRDAT/4",
+  "text": [
+   "Folks call us crows"
+  ],
+  "style": "narration",
+  "x": null,
+  "align": "left"
+ },
+ {
+  "id": "SPRDAT/5",
+  "text": [
+   "and hate our guts, but"
+  ],
+  "style": "narration",
+  "x": null,
+  "align": "left"
+ },
+ {
+  "id": "SPRDAT/6",
+  "text": [
+   "it beats being a bird"
+  ],
+  "style": "narration",
+  "x": null,
+  "align": "left"
+ },
+ {
+  "id": "SPRDAT/7",
+  "text": [
+   "in a cage, don't it?!"
+  ],
+  "style": "narration",
+  "x": null,
+  "align": "left"
+ },
+ {
+  "id": "SPRDAT/8",
+  "text": [
+   "Suzuran Boys' High School,"
+  ],
+  "style": "narration",
+  "x": null,
+  "align": "left"
+ },
+ {
+  "id": "SPRDAT/9",
+  "text": [
+   "also known as Crow School."
+  ],
+  "style": "narration",
+  "x": null,
+  "align": "left"
+ },
+ {
+  "id": "SPRDAT/10",
+  "text": [
+   "It was packed with punks"
+  ],
+  "style": "narration",
+  "x": null,
+  "align": "left"
+ },
+ {
+  "id": "SPRDAT/11",
+  "text": [
+   "as ominous and hated"
+  ],
+  "style": "narration",
+  "x": null,
+  "align": "left"
+ },
+ {
+  "id": "SPRDAT/12",
+  "text": [
+   "as crows themselves,"
+  ],
+  "style": "narration",
+  "x": null,
+  "align": "left"
+ },
+ {
+  "id": "SPRDAT/13",
+  "text": [
+   "and that's how it came"
+  ],
+  "style": "narration",
+  "x": null,
+  "align": "left"
+ },
+ {
+  "id": "SPRDAT/14",
+  "text": [
+   "to be known by that name"
+  ],
+  "style": "narration",
+  "x": null,
+  "align": "right"
+ },
+ {
+  "id": "SPRDAT/15",
+  "text": [
+   "."
+  ],
+  "style": "dot",
+  "x": 8,
+  "align": "left"
+ },
+ {
+  "id": "SPRDAT/16",
+  "text": [
+   "A dumping ground"
+  ],
+  "style": "narration",
+  "x": null,
+  "align": "left"
+ },
+ {
+  "id": "SPRDAT/17",
+  "text": [
+   "for washouts"
+  ],
+  "style": "narration",
+  "x": null,
+  "align": "right"
+ },
+ {
+  "id": "SPRDAT/18",
+  "text": [
+   "."
+  ],
+  "style": "dot",
+  "x": 6,
+  "align": "left"
+ },
+ {
+  "id": "SPRDAT/19",
+  "text": [
+   "The only thing you can trust here"
+  ],
+  "style": "narration",
+  "x": null,
+  "align": "left"
+ },
+ {
+  "id": "SPRDAT/20",
+  "text": [
+   "is your"
+  ],
+  "style": "narration",
+  "x": null,
+  "align": "left"
+ },
+ {
+  "id": "SPRDAT/21",
+  "text": [
+   "own"
+  ],
+  "style": "narration",
+  "x": null,
+  "align": "right"
+ },
+ {
+  "id": "SPRDAT/22",
+  "text": [
+   "strength alone"
+  ],
+  "style": "narration",
+  "x": null,
+  "align": "justify"
+ },
+ {
+  "id": "SPRDAT/23",
+  "text": [
+   "."
+  ],
+  "style": "dot",
+  "x": 0,
+  "align": "left"
+ },
+ {
+  "id": "SPR_EYE/1",
+  "text": [
+   "LONELY JOKER"
+  ],
+  "style": "title"
+ },
+ {
+  "id": "SPR_EYE/2",
+  "text": [
+   "HOUSEN'S",
+   "SKINHEAD ARMY"
+  ],
+  "style": "title"
+ },
+ {
+  "id": "SPR_EYE/3",
+  "text": [
+   "ON THE MOVE!",
+   "SNAKE HEADS!"
+  ],
+  "style": "title"
+ },
+ {
+  "id": "BUILD/0",
+  "text": [
+   "HARUMICHI",
+   "BOUYA"
+  ],
+  "style": "nameplate"
+ },
+ {
+  "id": "BUILD/1",
+  "text": [
+   "RINDAMAN"
+  ],
+  "style": "nameplate"
+ },
+ {
+  "id": "BUILD/2",
+  "text": [
+   "RYUSHIN",
+   "KUNOU"
+  ],
+  "style": "nameplate"
+ },
+ {
+  "id": "BUILD/3",
+  "text": [
+   "TATSUYA",
+   "BITOH"
+  ],
+  "style": "nameplate"
+ },
+ {
+  "id": "BUILD/4",
+  "text": [
+   "NOT SET"
+  ],
+  "style": "plate"
+ },
+ {
+  "id": "BUILD/5",
+  "text": [
+   "SUPER PUNCH"
+  ],
+  "style": "plate"
+ },
+ {
+  "id": "BUILD/6",
+  "text": [
+   "SUPER KICK"
+  ],
+  "style": "plate"
+ },
+ {
+  "id": "BUILD/7",
+  "text": [
+   "PUNCH"
+  ],
+  "style": "plate"
+ },
+ {
+  "id": "BUILD/8",
+  "text": [
+   "KICK"
+  ],
+  "style": "plate"
+ },
+ {
+  "id": "BUILD/9",
+  "text": [
+   "CLINCH"
+  ],
+  "style": "plate"
+ },
+ {
+  "id": "BUILD/10",
+  "text": [
+   "GERMAN SUPLEX"
+  ],
+  "style": "plate"
+ },
+ {
+  "id": "BUILD/11",
+  "text": [
+   "BODY BLOW"
+  ],
+  "style": "plate"
+ },
+ {
+  "id": "BUILD/12",
+  "text": [
+   "OVERHAND PUNCH"
+  ],
+  "style": "plate"
+ },
+ {
+  "id": "BUILD/13",
+  "text": [
+   "BACKFLIP KICK"
+  ],
+  "style": "plate"
+ },
+ {
+  "id": "BUILD/14",
+  "text": [
+   "SLIDING KICK"
+  ],
+  "style": "plate"
+ },
+ {
+  "id": "BUILD/15",
+  "text": [
+   "HOOK TO ELBOW"
+  ],
+  "style": "plate"
+ },
+ {
+  "id": "BUILD/16",
+  "text": [
+   "ROLLING KICK"
+  ],
+  "style": "plate"
+ },
+ {
+  "id": "BUILD/17",
+  "text": [
+   "HIGH KICK"
+  ],
+  "style": "plate"
+ },
+ {
+  "id": "BUILD/18",
+  "text": [
+   "HEADBUTT"
+  ],
+  "style": "plate"
+ },
+ {
+  "id": "BUILD/19",
+  "text": [
+   "JUMPING OVERHAND"
+  ],
+  "style": "plate"
+ },
+ {
+  "id": "BUILD/20",
+  "text": [
+   "FROG LEAP UPPER"
+  ],
+  "style": "plate"
+ },
+ {
+  "id": "BUILD/21",
+  "text": [
+   "ROUNDHOUSE KICK"
+  ],
+  "style": "plate"
+ },
+ {
+  "id": "BUILD/22",
+  "text": [
+   "AXE KICK"
+  ],
+  "style": "plate"
+ },
+ {
+  "id": "BUILD/23",
+  "text": [
+   "SOMERSAULT KICK"
+  ],
+  "style": "plate"
+ },
+ {
+  "id": "BUILD/24",
+  "text": [
+   "FRONT KICK"
+  ],
+  "style": "plate"
+ },
+ {
+  "id": "BUILD/25",
+  "text": [
+   "POWERBOMB"
+  ],
+  "style": "plate"
+ },
+ {
+  "id": "BUILD/26",
+  "text": [
+   "SUPER ROUNDHOUSE"
+  ],
+  "style": "plate"
+ },
+ {
+  "id": "BUILD/27",
+  "text": [
+   "RISING BODY BLOW"
+  ],
+  "style": "plate"
+ },
+ {
+  "id": "BUILD/28",
+  "text": [
+   "LOW KICK"
+  ],
+  "style": "plate"
+ },
+ {
+  "id": "BUILD/29",
+  "text": [
+   "UPPERCUT"
+  ],
+  "style": "plate"
+ },
+ {
+  "id": "BUILD/30",
+  "text": [
+   "HOOK"
+  ],
+  "style": "plate"
+ },
+ {
+  "id": "BUILD/31",
+  "text": [
+   "BACKFIST"
+  ],
+  "style": "plate"
+ },
+ {
+  "id": "BUILD/32",
+  "text": [
+   "CORKSCREW"
+  ],
+  "style": "plate"
+ },
+ {
+  "id": "BUILD/33",
+  "text": [
+   "FLYING KNEE"
+  ],
+  "style": "plate"
+ },
+ {
+  "id": "BUILD/42",
+  "text": [
+   "SP"
+  ],
+  "style": "icon",
+  "box": [
+   39,
+   12,
+   52,
+   25
+  ]
+ },
+ {
+  "id": "BUILD/44",
+  "text": [
+   "SP"
+  ],
+  "style": "icon",
+  "box": [
+   17,
+   39,
+   31,
+   52
+  ]
+ },
+ {
+  "id": "BUILD/52",
+  "text": [
+   "SP"
+  ],
+  "style": "icon",
+  "box": [
+   39,
+   11,
+   52,
+   24
+  ]
+ },
+ {
+  "id": "BUILD/54",
+  "text": [
+   "SP"
+  ],
+  "style": "icon",
+  "box": [
+   15,
+   39,
+   29,
+   52
+  ]
+ },
+ {
+  "id": "BUILD/90",
+  "text": [
+   "DONE"
+  ],
+  "style": "button"
+ },
+ {
+  "id": "BUILD/94",
+  "text": [
+   "AUTO"
+  ],
+  "style": "button"
+ },
+ {
+  "id": "BUILD/95",
+  "text": [
+   "SET"
+  ],
+  "style": "button"
+ },
+ {
+  "id": "BUILD/96",
+  "text": [
+   "DELETE"
+  ],
+  "style": "button"
+ },
+ {
+  "id": "BUILD/97",
+  "text": [
+   "DELETE  ALL"
+  ],
+  "style": "button"
+ },
+ {
+  "id": "BUILD/91",
+  "text": [
+   "A: YES"
+  ],
+  "style": "prompt"
+ },
+ {
+  "id": "BUILD/92",
+  "text": [
+   "B: NO"
+  ],
+  "style": "prompt"
+ },
+ {
+  "id": "BUILD/99",
+  "text": [
+   "COMBO 1 (or 2) has no moves set.",
+   "Use AUTO instead?"
+  ],
+  "style": "message"
+ },
+ {
+  "id": "BUILD/100",
+  "text": [
+   "Are you sure you want to exit",
+   "the COMBINATION BUILDER?"
+  ],
+  "style": "message"
+ },
+ {
+  "id": "BUILD/101",
+  "text": [
+   "All the moves you've set will be",
+   "cleared. Is that OK?"
+  ],
+  "style": "message"
+ },
+ {
+  "id": "BUILD/102",
+  "text": [
+   "Are you sure?"
+  ],
+  "style": "message"
+ },
+ {
+  "id": "CHARSLCT/8",
+  "text": [
+   "RYUSHIN",
+   "KUNOU"
+  ],
+  "style": "vertical"
+ },
+ {
+  "id": "CHARSLCT/9",
+  "text": [
+   "HARUMICHI",
+   "BOUYA"
+  ],
+  "style": "vertical"
+ },
+ {
+  "id": "CHARSLCT/10",
+  "text": [
+   "RINDAMAN"
+  ],
+  "style": "vertical"
+ },
+ {
+  "id": "CHARSLCT/11",
+  "text": [
+   "TATSUYA",
+   "BITOH"
+  ],
+  "style": "vertical"
+ }
+]

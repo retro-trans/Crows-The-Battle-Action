@@ -1,0 +1,93 @@
+[
+ {
+  "ja": "坊屋春道",
+  "en": "Harumichi Bouya",
+  "context": "player character; Suzuran",
+  "reference": "exe debug name HARUMITI; Wikipedia/MyAnimeList: Harumichi Bouya",
+  "status": "confirmed"
+ },
+ {
+  "ja": "リンダマン",
+  "en": "Rindaman",
+  "context": "player character; Suzuran",
+  "reference": "matches the health-bar name RINDAMAN in the original game",
+  "status": "approved"
+ },
+ {
+  "ja": "九能龍信",
+  "en": "Ryushin Kunou",
+  "context": "player character; The Front of Armament jacket",
+  "reference": "exe debug name RYUSHIN; family name reading Kunou",
+  "status": "provisional"
+ },
+ {
+  "ja": "美藤竜也",
+  "en": "Tatsuya Bitoh",
+  "context": "player character; Housen",
+  "reference": "matches the health-bar name BITOH in the original game",
+  "status": "approved"
+ },
+ {
+  "ja": "鈴蘭男子高等学校",
+  "en": "Suzuran Boys' High School",
+  "context": "school; nickname Crow School",
+  "reference": "Wikipedia: Suzuran",
+  "status": "confirmed"
+ },
+ {
+  "ja": "鳳仙",
+  "en": "Housen",
+  "context": "rival school with a skinhead gang",
+  "reference": "MyAnimeList: Housen Academy",
+  "status": "confirmed"
+ },
+ {
+  "ja": "スキンヘッド軍団",
+  "en": "Skinhead Army",
+  "context": "stage title",
+  "reference": "literal",
+  "status": "approved in project"
+ },
+ {
+  "ja": "スネイクヘッズ",
+  "en": "Snake Heads",
+  "context": "gang",
+  "reference": "English lettering in DEMO04 art and stage graffiti",
+  "status": "confirmed"
+ },
+ {
+  "ja": "武装戦線",
+  "en": "The Front of Armament",
+  "context": "gang",
+  "reference": "English lettering in EYE_BG01",
+  "status": "confirmed"
+ },
+ {
+  "ja": "クローズ",
+  "en": "Crows",
+  "context": "title",
+  "reference": "in-game logo lettering",
+  "status": "confirmed"
+ },
+ {
+  "ja": "特大",
+  "en": "Super",
+  "context": "move prefix; icon SP",
+  "reference": "project choice",
+  "status": "approved in project"
+ },
+ {
+  "ja": "おまかせ",
+  "en": "Auto",
+  "context": "combination builder",
+  "reference": "project choice",
+  "status": "approved in project"
+ },
+ {
+  "ja": "登録 / 未登録 / 登録完了",
+  "en": "Set / Not set / Done",
+  "context": "combination builder",
+  "reference": "project choice",
+  "status": "approved in project"
+ }
+]

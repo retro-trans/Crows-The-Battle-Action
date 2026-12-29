@@ -1,0 +1,280 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Playtest · crows-20261229</title>
+<style>
+body {margin:3vw auto;padding:0 4vw;max-width:1280px;background:#f4f6f9;
+       color:#132238;font:16px/1.5 system-ui;overflow-wrap:anywhere}
+a {color:#145499} main {display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,350px),1fr))}
+article {background:white;padding:1rem;border-radius:12px;border:1px solid #d7dfea}
+article:target {outline:3px solid #11766e} h2 {font-size:1.1rem;margin:.4rem 0}
+img {display:block;width:100%;height:260px;object-fit:contain;background:#101624;border-radius:6px}
+small {color:#435972} p {margin:.4rem 0} nav {margin:1rem 0}
+</style><body><h1>crows-20261229</h1><p>65 screenshots · Select a frame to open the original.
+<a href="screenshots.json">Screenshot list</a></p>
+<nav id="bugs"><h2>Bug history</h2>
+<p><b>B01</b> &nbsp; <a href="#s12">#12 before</a> → <a href="#s13">#13 before</a> → <a href="#s24">#24 verified</a> → <a href="#s25">#25 verified</a> → <a href="#s62">#62 verified</a></p>
+<p><b>B02</b> &nbsp; <a href="#s21">#21 before</a> → <a href="#s22">#22 before</a> → <a href="#s26">#26 verified</a> → <a href="#s27">#27 verified</a> → <a href="#s28">#28 verified</a></p>
+<p><b>B03</b> &nbsp; <a href="#s37">#37 before</a> → <a href="#s38">#38 failed</a></p>
+</nav>
+<main>
+<article id="s1">
+<small>#1 · Boot</small><h2>Opening narration</h2>
+<a href="screenshots/0001.png"><img loading="lazy" src="screenshots/0001.png" alt="Opening narration"></a>
+<p>Boot</p><small>Build 0.1.0-f00b64dc</small><p></p></article>
+<article id="s2">
+<small>#2 · Title</small><h2>Title</h2>
+<a href="screenshots/0002.png"><img loading="lazy" src="screenshots/0002.png" alt="Title"></a>
+<p>Opening &gt; Start</p><small>Build 0.1.0-f00b64dc</small><p></p></article>
+<article id="s3">
+<small>#3 · Title</small><h2>Main menu</h2>
+<a href="screenshots/0003.png"><img loading="lazy" src="screenshots/0003.png" alt="Main menu"></a>
+<p>Title &gt; Start</p><small>Build 0.1.0-f00b64dc</small><p></p></article>
+<article id="s4">
+<small>#4 · Options</small><h2>Option, NORMAL</h2>
+<a href="screenshots/0004.png"><img loading="lazy" src="screenshots/0004.png" alt="Option, NORMAL"></a>
+<p>Menu &gt; OPTION</p><small>Build 0.1.0-f00b64dc</small><p></p></article>
+<article id="s5">
+<small>#5 · Options</small><h2>Option, HARD</h2>
+<a href="screenshots/0005.png"><img loading="lazy" src="screenshots/0005.png" alt="Option, HARD"></a>
+<p>OPTION &gt; Level right</p><small>Build 0.1.0-f00b64dc</small><p></p></article>
+<article id="s6">
+<small>#6 · Options</small><h2>Option, EASY</h2>
+<a href="screenshots/0006.png"><img loading="lazy" src="screenshots/0006.png" alt="Option, EASY"></a>
+<p>OPTION &gt; Level left</p><small>Build 0.1.0-f00b64dc</small><p></p></article>
+<article id="s7">
+<small>#7 · Options</small><h2>Option, BGM test</h2>
+<a href="screenshots/0007.png"><img loading="lazy" src="screenshots/0007.png" alt="Option, BGM test"></a>
+<p>OPTION &gt; BGM right</p><small>Build 0.1.0-f00b64dc</small><p></p></article>
+<article id="s8">
+<small>#8 · Options</small><h2>Key config</h2>
+<a href="screenshots/0008.png"><img loading="lazy" src="screenshots/0008.png" alt="Key config"></a>
+<p>OPTION &gt; KEY-CONFIG</p><small>Build 0.1.0-f00b64dc</small><p></p></article>
+<article id="s9">
+<small>#9 · Options</small><h2>Key config, exit</h2>
+<a href="screenshots/0009.png"><img loading="lazy" src="screenshots/0009.png" alt="Key config, exit"></a>
+<p>KEY-CONFIG &gt; Up</p><small>Build 0.1.0-f00b64dc</small><p></p></article>
+<article id="s10">
+<small>#10 · Player select</small><h2>1P select</h2>
+<a href="screenshots/0010.png"><img loading="lazy" src="screenshots/0010.png" alt="1P select"></a>
+<p>1P-START</p><small>Build 0.1.0-f00b64dc</small><p></p></article>
+<article id="s11">
+<small>#11 · Player select</small><h2>2P select</h2>
+<a href="screenshots/0011.png"><img loading="lazy" src="screenshots/0011.png" alt="2P select"></a>
+<p>2P-START</p><small>Build 0.1.0-f00b64dc</small><p></p></article>
+<article id="s12">
+<small>#12 · Player select · <a href="#bugs">B01 before</a></small><h2>2P label reads LINDAMAN</h2>
+<a href="screenshots/0012.png"><img loading="lazy" src="screenshots/0012.png" alt="2P label reads LINDAMAN"></a>
+<p>2P-START &gt; 2P Start</p><small>Build 0.1.0-f00b64dc</small><p>Health bar calls the same fighter RINDAMAN</p></article>
+<article id="s13">
+<small>#13 · Stage 1 · <a href="#bugs">B01 before</a></small><h2>2P play, health bar reads RINDAMAN</h2>
+<a href="screenshots/0013.png"><img loading="lazy" src="screenshots/0013.png" alt="2P play, health bar reads RINDAMAN"></a>
+<p>2P-START &gt; stage 1</p><small>Build 0.1.0-f00b64dc</small><p>Proof of the name mismatch</p></article>
+<article id="s14">
+<small>#14 · Builder</small><h2>1P builder</h2>
+<a href="screenshots/0014.png"><img loading="lazy" src="screenshots/0014.png" alt="1P builder"></a>
+<p>2P-START</p><small>Build 0.1.0-f00b64dc</small><p></p></article>
+<article id="s15">
+<small>#15 · Builder</small><h2>2P builder, exit prompt</h2>
+<a href="screenshots/0015.png"><img loading="lazy" src="screenshots/0015.png" alt="2P builder, exit prompt"></a>
+<p>2P builder &gt; DONE</p><small>Build 0.1.0-f00b64dc</small><p></p></article>
+<article id="s16">
+<small>#16 · Stage 1</small><h2>Stage title TATTOO</h2>
+<a href="screenshots/0016.png"><img loading="lazy" src="screenshots/0016.png" alt="Stage title TATTOO"></a>
+<p>Builder &gt; A</p><small>Build 0.1.0-f00b64dc</small><p></p></article>
+<article id="s17">
+<small>#17 · Stage 1</small><h2>Eyecatch and loading</h2>
+<a href="screenshots/0017.png"><img loading="lazy" src="screenshots/0017.png" alt="Eyecatch and loading"></a>
+<p>After stage title</p><small>Build 0.1.0-f00b64dc</small><p></p></article>
+<article id="s18">
+<small>#18 · Stage 1</small><h2>Pause</h2>
+<a href="screenshots/0018.png"><img loading="lazy" src="screenshots/0018.png" alt="Pause"></a>
+<p>Start in play</p><small>Build 0.1.0-f00b64dc</small><p></p></article>
+<article id="s19">
+<small>#19 · Stage 1</small><h2>ROUND CLEAR</h2>
+<a href="screenshots/0019.png"><img loading="lazy" src="screenshots/0019.png" alt="ROUND CLEAR"></a>
+<p>Round 1 cleared</p><small>Build 0.1.0-f00b64dc</small><p></p></article>
+<article id="s20">
+<small>#20 · Game over</small><h2>GAME OVER</h2>
+<a href="screenshots/0020.png"><img loading="lazy" src="screenshots/0020.png" alt="GAME OVER"></a>
+<p>All lives lost</p><small>Build 0.1.0-f00b64dc</small><p></p></article>
+<article id="s21">
+<small>#21 · Stage 1 · <a href="#bugs">B02 before</a></small><h2>Health bar reads BITOH</h2>
+<a href="screenshots/0021.png"><img loading="lazy" src="screenshots/0021.png" alt="Health bar reads BITOH"></a>
+<p>Debug poke: Bitou</p><small>Build 0.1.1</small><p>Labels said BITOU</p></article>
+<article id="s22">
+<small>#22 · Player select · <a href="#bugs">B02 before</a></small><h2>Label reads BITOU</h2>
+<a href="screenshots/0022.png"><img loading="lazy" src="screenshots/0022.png" alt="Label reads BITOU"></a>
+<p>Debug poke: Bitou</p><small>Build 0.1.1</small><p></p></article>
+<article id="s23">
+<small>#23 · Stage 1</small><h2>Kunou health bar RYUSHIN</h2>
+<a href="screenshots/0023.png"><img loading="lazy" src="screenshots/0023.png" alt="Kunou health bar RYUSHIN"></a>
+<p>Debug poke: Kunou</p><small>Build 0.1.1</small><p>Matches the label</p></article>
+<article id="s24">
+<small>#24 · Player select · <a href="#bugs">B01 verified</a></small><h2>Label reads RINDAMAN</h2>
+<a href="screenshots/0024.png"><img loading="lazy" src="screenshots/0024.png" alt="Label reads RINDAMAN"></a>
+<p>1P-START &gt; Right &gt; Start</p><small>Build 0.1.1</small><p>Fresh boot</p></article>
+<article id="s25">
+<small>#25 · Builder · <a href="#bugs">B01 verified</a></small><h2>Name plate reads RINDAMAN</h2>
+<a href="screenshots/0025.png"><img loading="lazy" src="screenshots/0025.png" alt="Name plate reads RINDAMAN"></a>
+<p>Builder &gt; DONE</p><small>Build 0.1.1</small><p>Fresh boot. Matches health bar</p></article>
+<article id="s26">
+<small>#26 · Player select · <a href="#bugs">B02 verified</a></small><h2>Label reads BITOH</h2>
+<a href="screenshots/0026.png"><img loading="lazy" src="screenshots/0026.png" alt="Label reads BITOH"></a>
+<p>Debug poke: Bitoh</p><small>Build 0.1.2-0c170775</small><p>Fresh boot</p></article>
+<article id="s27">
+<small>#27 · Builder · <a href="#bugs">B02 verified</a></small><h2>Name plate reads BITOH</h2>
+<a href="screenshots/0027.png"><img loading="lazy" src="screenshots/0027.png" alt="Name plate reads BITOH"></a>
+<p>Debug poke: Bitoh</p><small>Build 0.1.2-0c170775</small><p>Fresh boot</p></article>
+<article id="s28">
+<small>#28 · Stage 1 · <a href="#bugs">B02 verified</a></small><h2>Health bar reads BITOH</h2>
+<a href="screenshots/0028.png"><img loading="lazy" src="screenshots/0028.png" alt="Health bar reads BITOH"></a>
+<p>Debug poke: Bitoh</p><small>Build 0.1.2-0c170775</small><p>All three places agree</p></article>
+<article id="s29">
+<small>#29 · Stage 1</small><h2>Round 2 clear</h2>
+<a href="screenshots/0029.png"><img loading="lazy" src="screenshots/0029.png" alt="Round 2 clear"></a>
+<p>Harumichi, EASY</p><small>Build 0.1.2-0c170775</small><p></p></article>
+<article id="s30">
+<small>#30 · Stage 1</small><h2>Round 3 route A, factory</h2>
+<a href="screenshots/0030.png"><img loading="lazy" src="screenshots/0030.png" alt="Round 3 route A, factory"></a>
+<p>Harumichi, EASY</p><small>Build 0.1.2-0c170775</small><p></p></article>
+<article id="s31">
+<small>#31 · Stage 1</small><h2>Round 3 route B, warehouse and bikers</h2>
+<a href="screenshots/0031.png"><img loading="lazy" src="screenshots/0031.png" alt="Round 3 route B, warehouse and bikers"></a>
+<p>Rindaman, EASY</p><small>Build 0.1.2-0c170775</small><p></p></article>
+<article id="s32">
+<small>#32 · Stage 1</small><h2>Boss</h2>
+<a href="screenshots/0032.png"><img loading="lazy" src="screenshots/0032.png" alt="Boss"></a>
+<p>Harumichi, round 4</p><small>Build 0.1.2-0c170775</small><p></p></article>
+<article id="s33">
+<small>#33 · Stage 1</small><h2>Continue countdown</h2>
+<a href="screenshots/0033.png"><img loading="lazy" src="screenshots/0033.png" alt="Continue countdown"></a>
+<p>All lives lost</p><small>Build 0.1.2-0c170775</small><p></p></article>
+<article id="s34">
+<small>#34 · Stage 1</small><h2>STAGE CLEAR</h2>
+<a href="screenshots/0034.png"><img loading="lazy" src="screenshots/0034.png" alt="STAGE CLEAR"></a>
+<p>Boss beaten after one continue</p><small>Build 0.1.2-0c170775</small><p></p></article>
+<article id="s35">
+<small>#35 · Stage 1</small><h2>Picture after the clear</h2>
+<a href="screenshots/0035.png"><img loading="lazy" src="screenshots/0035.png" alt="Picture after the clear"></a>
+<p>After STAGE CLEAR</p><small>Build 0.1.2-0c170775</small><p></p></article>
+<article id="s36">
+<small>#36 · Stage 1</small><h2>PLAYER SELECT between stages</h2>
+<a href="screenshots/0036.png"><img loading="lazy" src="screenshots/0036.png" alt="PLAYER SELECT between stages"></a>
+<p>After the picture</p><small>Build 0.1.2-0c170775</small><p></p></article>
+<article id="s37">
+<small>#37 · Stage 1 · <a href="#bugs">B03 before</a></small><h2>Boss gone, timer frozen</h2>
+<a href="screenshots/0037.png"><img loading="lazy" src="screenshots/0037.png" alt="Boss gone, timer frozen"></a>
+<p>Rindaman, after a continue</p><small>Build 0.1.2-0c170775</small><p>Boss is far off screen, round never ends</p></article>
+<article id="s38">
+<small>#38 · Stage 1 · <a href="#bugs">B03 failed</a></small><h2>Same lock on the original disc</h2>
+<a href="screenshots/0038.png"><img loading="lazy" src="screenshots/0038.png" alt="Same lock on the original disc"></a>
+<p>Same inputs, Japanese disc</p><small>Build original-3e45749f</small><p>Identical states in all 97 log rows, so not caused by the patch</p></article>
+<article id="s39">
+<small>#39 · Player select</small><h2>PLAYER SELECT banner</h2>
+<a href="screenshots/0039.png"><img loading="lazy" src="screenshots/0039.png" alt="PLAYER SELECT banner"></a>
+<p>After stage 1</p><small>Build 0.1.2-0c170775</small><p></p></article>
+<article id="s40">
+<small>#40 · Player select</small><h2>Loading</h2>
+<a href="screenshots/0040.png"><img loading="lazy" src="screenshots/0040.png" alt="Loading"></a>
+<p>Before the builder</p><small>Build 0.1.2-0c170775</small><p></p></article>
+<article id="s41">
+<small>#41 · Builder</small><h2>Exit prompt before stage 2</h2>
+<a href="screenshots/0041.png"><img loading="lazy" src="screenshots/0041.png" alt="Exit prompt before stage 2"></a>
+<p>After stage 1</p><small>Build 0.1.2-0c170775</small><p></p></article>
+<article id="s42">
+<small>#42 · Stage 2</small><h2>Stage title LONELY JOKER</h2>
+<a href="screenshots/0042.png"><img loading="lazy" src="screenshots/0042.png" alt="Stage title LONELY JOKER"></a>
+<p>Normal play</p><small>Build 0.1.2-0c170775</small><p>Translated title, reached without memory edits</p></article>
+<article id="s43">
+<small>#43 · Stage 2</small><h2>Eyecatch and loading</h2>
+<a href="screenshots/0043.png"><img loading="lazy" src="screenshots/0043.png" alt="Eyecatch and loading"></a>
+<p>Normal play</p><small>Build 0.1.2-0c170775</small><p></p></article>
+<article id="s44">
+<small>#44 · Stage 2</small><h2>Round 1</h2>
+<a href="screenshots/0044.png"><img loading="lazy" src="screenshots/0044.png" alt="Round 1"></a>
+<p>Normal play</p><small>Build 0.1.2-0c170775</small><p></p></article>
+<article id="s45">
+<small>#45 · Stage 2</small><h2>Round 1 clear</h2>
+<a href="screenshots/0045.png"><img loading="lazy" src="screenshots/0045.png" alt="Round 1 clear"></a>
+<p>Normal play</p><small>Build 0.1.2-0c170775</small><p></p></article>
+<article id="s46">
+<small>#46 · Stage 2</small><h2>Round 2, GO! sign</h2>
+<a href="screenshots/0046.png"><img loading="lazy" src="screenshots/0046.png" alt="Round 2, GO! sign"></a>
+<p>Normal play</p><small>Build 0.1.2-0c170775</small><p></p></article>
+<article id="s47">
+<small>#47 · Stage 2</small><h2>Round 3, park</h2>
+<a href="screenshots/0047.png"><img loading="lazy" src="screenshots/0047.png" alt="Round 3, park"></a>
+<p>Normal play</p><small>Build 0.1.2-0c170775</small><p></p></article>
+<article id="s48">
+<small>#48 · Stage 2</small><h2>Round 4, riverside</h2>
+<a href="screenshots/0048.png"><img loading="lazy" src="screenshots/0048.png" alt="Round 4, riverside"></a>
+<p>Normal play</p><small>Build 0.1.2-0c170775</small><p></p></article>
+<article id="s49">
+<small>#49 · Stage 2</small><h2>Boss at the shrine</h2>
+<a href="screenshots/0049.png"><img loading="lazy" src="screenshots/0049.png" alt="Boss at the shrine"></a>
+<p>Normal play</p><small>Build 0.1.2-0c170775</small><p></p></article>
+<article id="s50">
+<small>#50 · Stage 2</small><h2>STAGE CLEAR</h2>
+<a href="screenshots/0050.png"><img loading="lazy" src="screenshots/0050.png" alt="STAGE CLEAR"></a>
+<p>Normal play</p><small>Build 0.1.2-0c170775</small><p></p></article>
+<article id="s51">
+<small>#51 · Stage 2</small><h2>Picture after the clear, fading in</h2>
+<a href="screenshots/0051.png"><img loading="lazy" src="screenshots/0051.png" alt="Picture after the clear, fading in"></a>
+<p>After STAGE CLEAR</p><small>Build 0.1.2-0c170775</small><p></p></article>
+<article id="s52">
+<small>#52 · Player select</small><h2>Kunou unlocked and chosen</h2>
+<a href="screenshots/0052.png"><img loading="lazy" src="screenshots/0052.png" alt="Kunou unlocked and chosen"></a>
+<p>After stage 2</p><small>Build 0.1.2-0c170775</small><p>Label RYUSHIN KUNOU without memory edits</p></article>
+<article id="s53">
+<small>#53 · Builder</small><h2>Kunou, exit prompt</h2>
+<a href="screenshots/0053.png"><img loading="lazy" src="screenshots/0053.png" alt="Kunou, exit prompt"></a>
+<p>After stage 2</p><small>Build 0.1.2-0c170775</small><p></p></article>
+<article id="s54">
+<small>#54 · Stage 3</small><h2>Stage title HOUSEN&#x27;S SKINHEAD ARMY</h2>
+<a href="screenshots/0054.png"><img loading="lazy" src="screenshots/0054.png" alt="Stage title HOUSEN&#x27;S SKINHEAD ARMY"></a>
+<p>Normal play</p><small>Build 0.1.2-0c170775</small><p></p></article>
+<article id="s55">
+<small>#55 · Stage 3</small><h2>Eyecatch and loading</h2>
+<a href="screenshots/0055.png"><img loading="lazy" src="screenshots/0055.png" alt="Eyecatch and loading"></a>
+<p>Normal play</p><small>Build 0.1.2-0c170775</small><p></p></article>
+<article id="s56">
+<small>#56 · Stage 3</small><h2>Continue, credit 4</h2>
+<a href="screenshots/0056.png"><img loading="lazy" src="screenshots/0056.png" alt="Continue, credit 4"></a>
+<p>Normal play</p><small>Build 0.1.2-0c170775</small><p></p></article>
+<article id="s57">
+<small>#57 · Stage 3</small><h2>Round 2, shops</h2>
+<a href="screenshots/0057.png"><img loading="lazy" src="screenshots/0057.png" alt="Round 2, shops"></a>
+<p>Normal play</p><small>Build 0.1.2-0c170775</small><p></p></article>
+<article id="s58">
+<small>#58 · Stage 3</small><h2>Round 3, station</h2>
+<a href="screenshots/0058.png"><img loading="lazy" src="screenshots/0058.png" alt="Round 3, station"></a>
+<p>Normal play</p><small>Build 0.1.2-0c170775</small><p></p></article>
+<article id="s59">
+<small>#59 · Stage 3</small><h2>Boss</h2>
+<a href="screenshots/0059.png"><img loading="lazy" src="screenshots/0059.png" alt="Boss"></a>
+<p>Normal play</p><small>Build 0.1.2-0c170775</small><p></p></article>
+<article id="s60">
+<small>#60 · Stage 3</small><h2>STAGE CLEAR</h2>
+<a href="screenshots/0060.png"><img loading="lazy" src="screenshots/0060.png" alt="STAGE CLEAR"></a>
+<p>Normal play</p><small>Build 0.1.2-0c170775</small><p></p></article>
+<article id="s61">
+<small>#61 · Stage 3</small><h2>Picture after the clear, fading in</h2>
+<a href="screenshots/0061.png"><img loading="lazy" src="screenshots/0061.png" alt="Picture after the clear, fading in"></a>
+<p>After STAGE CLEAR</p><small>Build 0.1.2-0c170775</small><p></p></article>
+<article id="s62">
+<small>#62 · Builder · <a href="#bugs">B01 verified</a></small><h2>Rindaman, exit prompt</h2>
+<a href="screenshots/0062.png"><img loading="lazy" src="screenshots/0062.png" alt="Rindaman, exit prompt"></a>
+<p>After stage 3</p><small>Build 0.1.2-0c170775</small><p>Final build</p></article>
+<article id="s63">
+<small>#63 · Stage 4</small><h2>Stage title ON THE MOVE! SNAKE HEADS!</h2>
+<a href="screenshots/0063.png"><img loading="lazy" src="screenshots/0063.png" alt="Stage title ON THE MOVE! SNAKE HEADS!"></a>
+<p>Normal play</p><small>Build 0.1.2-0c170775</small><p></p></article>
+<article id="s64">
+<small>#64 · Stage 4</small><h2>Eyecatch</h2>
+<a href="screenshots/0064.png"><img loading="lazy" src="screenshots/0064.png" alt="Eyecatch"></a>
+<p>Normal play</p><small>Build 0.1.2-0c170775</small><p></p></article>
+<article id="s65">
+<small>#65 · Stage 1</small><h2>Pause</h2>
+<a href="screenshots/0065.png"><img loading="lazy" src="screenshots/0065.png" alt="Pause"></a>
+<p>Rindaman, round 3</p><small>Build 0.1.2-0c170775</small><p></p></article>
+</main></body></html>
